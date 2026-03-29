@@ -10,6 +10,7 @@ deviceinfo_year="2021"
 deviceinfo_dtb_uz801="qcom/msm8916-yiming-uz801v3"
 deviceinfo_dtb_ufi001c="qcom/msm8916-thwc-ufi001c"
 deviceinfo_dtb_uf896="qcom/msm8916-thwc-uf896"
+deviceinfo_dtb_mifi="qcom/msm8916-mifi-mifiv1"
 deviceinfo_append_dtb="true"
 deviceinfo_arch="aarch64"
 

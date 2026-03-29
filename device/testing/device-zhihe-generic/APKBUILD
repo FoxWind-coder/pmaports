@@ -24,6 +24,7 @@ subpackages="
 	$pkgname-kernel-ufi001c:kernel_ufi001c
 	$pkgname-kernel-uf896:kernel_uf896
 	$pkgname-kernel-uz801:kernel_uz801
+	$pkgname-kernel-mifi:kernel_mifi
 "
 
 build() {
@@ -59,7 +60,13 @@ kernel_uz801() {
 	devicepkg_subpackage_kernel $startdir $pkgname $subpkgname
 }
 
+kernel_mifi() {
+	pkgdesc="MIFI v1.0"
+	depends="linux-postmarketos-qcom-msm8916"
+	devicepkg_subpackage_kernel $startdir $pkgname $subpkgname
+}
+
 sha512sums="
-c8540cfb5f2e9bf9d5b2736762ef7dceb2243e8a4d439f4ca9382c670818dd4641ea3559dc0054901a37070a05576f6dccb279f4de4e36513af00cf41c17a7b3  deviceinfo
+d58ebdfd89c424a10c2983a8df1c59136572b204097b5588cc4c6e15a0eef75d8efae01f532b8ec1d21e324dac3f17ff6ffecf8a6bb69bdc88123c73548f0eca  deviceinfo
 37e1e5f8839b624ab3eb850a24ed4daeb61a651257a1fb593f49cb869323e5d1b339c831a18eb26a9d7bd0a618ea9eb2bb9bf3882133af5f2606a878e6d39c67  kernel-cmdline.conf
 "
